@@ -7,6 +7,12 @@ import { SplitText } from "gsap/SplitText";
 import { CustomEase } from "gsap/CustomEase";
 import { useGSAP } from "@gsap/react";
 
+// Play once, never reverse. Deliberately not `once: true`: a once-trigger
+// kills itself when created already past its start (e.g. arriving on a
+// page that is still scrolled down after a language switch), and in
+// GSAP 3.15 that mutates ScrollTrigger's list mid-refresh and throws.
+const PLAY_ONCE = "play none none none";
+
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText, CustomEase);
 
 // A rip: slow first give, a fast pull, then it catches and settles.
@@ -77,7 +83,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             const lift = i % 2 === 0 ? -1 : 1;
             gsap
               .timeline({
-                scrollTrigger: { trigger: bill, start: "top 68%", once: true },
+                scrollTrigger: { trigger: bill, start: "top 68%", toggleActions: PLAY_ONCE },
                 onComplete: () => gsap.set(top, { display: "none" }),
               })
               // The left half lifts up and away, never across the heading column.
@@ -112,7 +118,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             rotation: -9,
             duration: 1.1,
             ease: "expo.out",
-            scrollTrigger: { trigger: q(".nn-photo")[0], start: "top 88%", once: true },
+            scrollTrigger: { trigger: q(".nn-photo")[0], start: "top 88%", toggleActions: PLAY_ONCE },
           });
 
           /* ── 3. Process: bills pasted onto one line ───────────────── */
@@ -140,7 +146,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
                 rotation: gsap.utils.random(-3, 3),
                 duration: 0.9,
                 ease: "expo.out",
-                scrollTrigger: { trigger: step, start: "top 85%", once: true },
+                scrollTrigger: { trigger: step, start: "top 85%", toggleActions: PLAY_ONCE },
               });
             });
           }
@@ -151,7 +157,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             clipPath: "inset(0% 0% 0% 100%)",
             duration: 1.2,
             ease: "expo.inOut",
-            scrollTrigger: { trigger: lawPoster, start: "top 75%", once: true },
+            scrollTrigger: { trigger: lawPoster, start: "top 75%", toggleActions: PLAY_ONCE },
             clearProps: "clipPath",
           });
           SplitText.create(q(".law-title")[0], {
@@ -164,7 +170,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
                 duration: 0.9,
                 stagger: 0.07,
                 ease: "expo.out",
-                scrollTrigger: { trigger: lawPoster, start: "top 60%", once: true },
+                scrollTrigger: { trigger: lawPoster, start: "top 60%", toggleActions: PLAY_ONCE },
               });
             },
           });
@@ -173,7 +179,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             rotation: 6,
             duration: 1.2,
             ease: "expo.out",
-            scrollTrigger: { trigger: lawPoster, start: "top 55%", once: true },
+            scrollTrigger: { trigger: lawPoster, start: "top 55%", toggleActions: PLAY_ONCE },
           });
 
           // The doorbell panel is slapped over the room photo, last.
@@ -184,15 +190,19 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             duration: 0.7,
             ease: "back.out(1.7)",
             delay: 0.35,
-            scrollTrigger: { trigger: lawPoster, start: "top 55%", once: true },
+            scrollTrigger: { trigger: lawPoster, start: "top 55%", toggleActions: PLAY_ONCE },
           });
 
           /* ── 5. What we buy: the rules are drawn in ────────────────── */
+          const played = new WeakSet<Element>();
           ScrollTrigger.batch(q(".buy-rule"), {
             start: "top 90%",
-            once: true,
-            onEnter: (els) =>
-              gsap.from(els, { scaleX: 0, duration: 0.8, ease: "expo.out", stagger: 0.08 }),
+            onEnter: (entered) => {
+              const els = entered.filter((el) => !played.has(el));
+              els.forEach((el) => played.add(el));
+              if (!els.length) return;
+              gsap.from(els, { scaleX: 0, duration: 0.8, ease: "expo.out", stagger: 0.08 });
+            },
           });
 
           /* ── 6. Close: the last poster is slapped onto the wall ───── */
@@ -202,7 +212,7 @@ export function HomeMotion({ children }: { children: ReactNode }) {
             yPercent: 6,
             duration: 0.75,
             ease: "back.out(1.6)",
-            scrollTrigger: { trigger: q(".close")[0], start: "top 75%", once: true },
+            scrollTrigger: { trigger: q(".close")[0], start: "top 75%", toggleActions: PLAY_ONCE },
           });
         },
       );

@@ -35,9 +35,13 @@ export function LanguageSwitcher({ tone = "dark" }: Props) {
             aria-pressed={active}
             aria-label={t(code === "nl" ? "nlFull" : "enFull")}
             disabled={pending}
-            onClick={() =>
-              startTransition(() => router.replace(pathname, { locale: code }))
-            }
+            onClick={() => {
+              if (active) return;
+              // Arrive at the top, as Next would anyway; scroll-triggered motion
+              // on the new page then starts from a clean position.
+              window.scrollTo({ top: 0, behavior: "instant" });
+              startTransition(() => router.replace(pathname, { locale: code }));
+            }}
             className={`font-display min-w-11 px-2.5 py-1.5 text-[1.05rem] font-extrabold leading-none tracking-[0.06em] transition-colors ${
               active
                 ? light
