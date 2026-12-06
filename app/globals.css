@@ -1,0 +1,582 @@
+@import "tailwindcss";
+
+/* ──────────────────────────────────────────────────────────────
+   Huurbaken — torn hoarding
+   Paste board, poster paper, five inks, fibrous tear edges.
+   ────────────────────────────────────────────────────────────── */
+
+:root {
+  --board: #b9b4aa;
+  /* Base under the paste-board texture; renders as --board once the board.svg and grain overlays multiply on top. */
+  --board-base: #cdc8be;
+  --board-deep: #a59f93;
+  --chalk: #ece8df;
+  --chalk-2: #e1dccf;
+  --fibre: #f5f2eb;
+  --ink: #171615;
+  --ink-soft: #3b3834;
+  --red: #c4321f;
+  --red-deep: #9f2617;
+  --indigo: #2f5486;
+  --indigo-deep: #213d63;
+  --wheat: #d9b23c;
+
+  --tear: 18px;
+  --tear-b-img: url("/textures/tear-b.svg");
+  --tear-t-img: url("/textures/tear-t.svg");
+  --tear-w: 1200px;
+  --fibre-w: 2.5px;
+
+  --t-1: clamp(2.6rem, 1.5rem + 3.9vw, 5.25rem);
+  --t-2: clamp(2rem, 1.45rem + 2vw, 3.25rem);
+  --t-3: clamp(1.45rem, 1.2rem + 0.8vw, 1.9rem);
+  --t-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --t-body: 1.0625rem;
+  --t-bill: 0.8125rem;
+
+  --shell: 86rem;
+  --gutter: clamp(1rem, 3.2vw, 3rem);
+  --section: clamp(5rem, 9vw, 9rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --lift: drop-shadow(0 14px 18px rgb(23 22 21 / 0.2));
+}
+
+@theme inline {
+  --color-board: var(--board);
+  --color-board-deep: var(--board-deep);
+  --color-board-base: var(--board-base);
+  --color-chalk: var(--chalk);
+  --color-chalk-2: var(--chalk-2);
+  --color-fibre: var(--fibre);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-red: var(--red);
+  --color-red-deep: var(--red-deep);
+  --color-indigo: var(--indigo);
+  --color-indigo-deep: var(--indigo-deep);
+  --color-wheat: var(--wheat);
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-body);
+  --font-bill: var(--font-bill);
+}
+
+/* ── Base ──────────────────────────────────────────────────── */
+
+html {
+  background: var(--ink);
+  color: var(--ink);
+  scrollbar-color: var(--ink-soft) var(--board);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: var(--t-body);
+  line-height: 1.6;
+  background-color: var(--board-base);
+  background-image: url("/textures/grain.svg"), url("/textures/board.svg");
+  background-blend-mode: multiply;
+  caret-color: var(--red);
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--wheat);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--wheat);
+}
+
+a {
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1.5px;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.shell {
+  width: 100%;
+  max-width: var(--shell);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--chalk);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ── Type ──────────────────────────────────────────────────── */
+
+.display {
+  font-family: var(--font-display), "Arial Narrow", sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.86;
+  letter-spacing: -0.005em;
+}
+.t-hero-tight { font-size: clamp(2.35rem, 1.3rem + 3.3vw, 4.25rem); line-height: 0.88; }
+.hero-photo { filter: saturate(1) contrast(1.06) brightness(1.04) !important; }
+.t-1 { font-size: var(--t-1); }
+.t-2 { font-size: var(--t-2); line-height: 0.9; }
+.t-3 {
+  font-size: var(--t-3);
+  line-height: 0.95;
+}
+
+.serif {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  text-transform: none;
+}
+
+.bill {
+  font-family: var(--font-bill), "Courier New", monospace;
+  font-size: var(--t-bill);
+  letter-spacing: 0.04em;
+  line-height: 1.45;
+}
+
+.lead {
+  font-size: var(--t-lead);
+  line-height: 1.55;
+  max-width: 38rem;
+}
+
+.prose-measure {
+  max-width: 66ch;
+}
+
+/* ── Paper & board surfaces ────────────────────────────────── */
+
+.sheet {
+  --tone: var(--chalk);
+  background-color: var(--tone);
+  background-image: url("/textures/grain.svg");
+  background-blend-mode: multiply;
+  position: relative;
+}
+.tone-chalk { --tone: var(--chalk); color: var(--ink); }
+.tone-red { --tone: var(--red); color: var(--chalk); }
+.tone-indigo { --tone: var(--indigo); color: var(--chalk); }
+.tone-ink { --tone: var(--ink); color: var(--chalk); }
+.tone-wheat { --tone: var(--wheat); color: var(--ink); }
+.tone-board { --tone: var(--board-deep); color: var(--ink); }
+
+/* Torn edges: a solid body plus a ragged strip on each torn side. */
+.tear-b {
+  mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - var(--tear) + 1px) no-repeat,
+    var(--tear-b-img) bottom / var(--tear-w) var(--tear) repeat-x;
+}
+.tear-t {
+  mask:
+    linear-gradient(#000 0 0) bottom / 100% calc(100% - var(--tear) + 1px) no-repeat,
+    var(--tear-t-img) top / var(--tear-w) var(--tear) repeat-x;
+}
+.tear-tb {
+  mask:
+    linear-gradient(#000 0 0) center / 100% calc(100% - 2 * var(--tear) + 2px) no-repeat,
+    var(--tear-t-img) top / var(--tear-w) var(--tear) repeat-x,
+    var(--tear-b-img) bottom / var(--tear-w) var(--tear) repeat-x;
+}
+.tear-r {
+  mask:
+    linear-gradient(#000 0 0) left / calc(100% - var(--tear) + 1px) 100% no-repeat,
+    url("/textures/tear-r.svg") right / var(--tear) 1200px repeat-y;
+}
+.tear-l {
+  mask:
+    linear-gradient(#000 0 0) right / calc(100% - var(--tear) + 1px) 100% no-repeat,
+    url("/textures/tear-l.svg") left / var(--tear) 1200px repeat-y;
+}
+.tear-lr {
+  mask:
+    linear-gradient(#000 0 0) center / calc(100% - 2 * var(--tear) + 2px) 100% no-repeat,
+    url("/textures/tear-l.svg") left / var(--tear) 1200px repeat-y,
+    url("/textures/tear-r.svg") right / var(--tear) 1200px repeat-y;
+}
+
+/* Tear profiles: each sheet gets one of three, so no two neighbours rip alike. */
+.tv-2 {
+  --tear: 24px;
+  --tear-b-img: url("/textures/tear-b2.svg");
+  --tear-t-img: url("/textures/tear-t2.svg");
+  --tear-w: 1400px;
+  --fibre-w: 3.5px;
+}
+.tv-3 {
+  --tear: 14px;
+  --tear-b-img: url("/textures/tear-b3.svg");
+  --tear-t-img: url("/textures/tear-t3.svg");
+  --tear-w: 900px;
+  --fibre-w: 2px;
+}
+
+/* The wrapper of a torn sheet carries the exposed white fibre and the lift. */
+.rim {
+  filter: drop-shadow(0 var(--fibre-w) 0 var(--fibre))
+    drop-shadow(0 calc(var(--fibre-w) * -1) 0 var(--fibre)) var(--lift);
+}
+.rim-x {
+  filter: drop-shadow(2.5px 0 0 var(--fibre)) drop-shadow(-2.5px 0 0 var(--fibre))
+    var(--lift);
+}
+.rim-flat {
+  filter: drop-shadow(0 var(--fibre-w) 0 var(--fibre))
+    drop-shadow(0 calc(var(--fibre-w) * -1) 0 var(--fibre));
+}
+
+/* Speckled, press-worn ink on display lettering set on poster colour. */
+.worn {
+  mask: linear-gradient(#000 0 0), url("/textures/grain.svg") 0 0 / 220px 220px;
+  mask-composite: subtract;
+}
+
+/* A colour photograph printed on poster paper: a faint dot screen and a
+   touch of ink density, so it sits in the paper instead of on it. */
+.halftone {
+  position: relative;
+  overflow: hidden;
+  background: var(--tone, var(--chalk));
+  isolation: isolate;
+}
+.halftone img {
+  filter: saturate(0.92) contrast(1.06) sepia(0.06);
+}
+.halftone::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, rgb(23 22 21 / 0.28) 0 0.6px, transparent 1px) 0 0 / 3.5px 3.5px,
+    url("/textures/grain.svg");
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+}
+
+/* ── Controls ──────────────────────────────────────────────── */
+
+.slip {
+  --slip: var(--ink);
+  --slip-ink: var(--chalk);
+  --tear: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  padding: 0.7rem 1.9rem 0.6rem;
+  background-color: var(--slip);
+  background-image: url("/textures/grain.svg");
+  background-blend-mode: multiply;
+  color: var(--slip-ink);
+  font-family: var(--font-display), sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  mask:
+    linear-gradient(#000 0 0) center / calc(100% - 2 * var(--tear) + 2px) 100% no-repeat,
+    url("/textures/tear-l.svg") left / var(--tear) 600px repeat-y,
+    url("/textures/tear-r.svg") right / var(--tear) 600px repeat-y;
+  transition:
+    background-color 0.2s var(--ease-out),
+    transform 0.35s var(--ease-out);
+}
+.slip:hover {
+  --slip: var(--red);
+  transform: translateY(-2px) rotate(-0.6deg);
+}
+.slip:active {
+  transform: translateY(0) rotate(0);
+}
+.slip:disabled {
+  cursor: progress;
+  --slip: var(--ink-soft);
+  transform: none;
+}
+.slip:focus-visible {
+  outline: none;
+  box-shadow: none;
+  --slip: var(--red);
+}
+.slip-wrap:has(.slip:focus-visible) {
+  filter: drop-shadow(0 0 0 var(--wheat)) drop-shadow(3px 3px 0 var(--wheat)) drop-shadow(-3px -3px 0 var(--wheat));
+}
+.slip-red { --slip: var(--red); }
+.slip-red:hover { --slip: var(--ink); }
+.slip-chalk { --slip: var(--chalk); --slip-ink: var(--ink); }
+.slip-chalk:hover { --slip: var(--wheat); }
+.slip-sm {
+  min-height: 2.6rem;
+  font-size: 1.05rem;
+  padding: 0.55rem 1.35rem 0.45rem;
+}
+.slip .arrow {
+  width: 1.1em;
+  height: 1.1em;
+  transition: transform 0.35s var(--ease-out);
+}
+.slip:hover .arrow {
+  transform: translateX(4px);
+}
+
+.text-link {
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+  transition: text-decoration-color 0.2s, color 0.2s;
+}
+.text-link:hover {
+  color: var(--red);
+  text-decoration-color: currentColor;
+}
+
+/* Form fields: pasted label strip over a pressed paper field. */
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+.field label,
+.field legend {
+  font-family: var(--font-bill), monospace;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  font-size: 1.0625rem;
+  color: var(--ink);
+  background: color-mix(in srgb, var(--chalk-2) 70%, white);
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  border-radius: 0;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.field textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #6b665e;
+}
+.field input:hover,
+.field textarea:hover {
+  background: color-mix(in srgb, var(--chalk) 60%, white);
+}
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  background: #fbf9f4;
+  border-bottom-color: var(--red);
+  box-shadow: inset 0 -1px 0 var(--red);
+}
+.field input:focus-visible,
+.field textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.field input[aria-invalid="true"],
+.field textarea[aria-invalid="true"] {
+  border-bottom-color: var(--red);
+  background: color-mix(in srgb, var(--red) 9%, var(--chalk));
+}
+.field .hint {
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+.field .error {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--red-deep);
+}
+
+/* Property type: the committed choice draws solid, the others stay dashed. */
+.choice {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.choice label {
+  flex: 1 1 5.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.9rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px dashed color-mix(in srgb, var(--ink) 55%, transparent);
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+.choice label:hover {
+  border-color: var(--ink);
+}
+.choice input:checked + label {
+  border-style: solid;
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--chalk);
+}
+.choice input:focus-visible + label {
+  outline: 3px solid var(--wheat);
+  outline-offset: 2px;
+}
+
+/* ── FAQ ───────────────────────────────────────────────────── */
+
+.faq-item {
+  border-top: 2px solid var(--ink);
+}
+.faq-item:last-child {
+  border-bottom: 2px solid var(--ink);
+}
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.15rem 0;
+  cursor: pointer;
+  font-family: var(--font-display), sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.75rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item summary:hover {
+  color: var(--red);
+}
+.faq-item .plus {
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  position: relative;
+  transition: transform 0.35s var(--ease-out);
+}
+.faq-item .plus::before,
+.faq-item .plus::after {
+  content: "";
+  position: absolute;
+  inset: 50% 0 auto;
+  height: 2.5px;
+  margin-top: -1.25px;
+  background: currentColor;
+}
+.faq-item .plus::after {
+  transform: rotate(90deg);
+}
+.faq-item[open] .plus {
+  transform: rotate(45deg);
+}
+.faq-item .answer {
+  padding: 0 0 1.5rem;
+  max-width: 62ch;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 1024px) {
+  .motion .process-pin {
+    min-height: 100svh;
+  }
+}
+
+/* ── Motion-only layers ────────────────────────────────────── */
+
+/* The listing poster pasted over the hero and the bills over each
+   "not needed" reason exist only when motion runs. Without motion
+   (or JavaScript) the content underneath is simply visible. */
+.motion-layer {
+  display: none;
+}
+.motion .motion-layer {
+  display: block;
+}
+/* Safety net: if the script never runs, the cover is gone after 4s. */
+.motion .rip-cover {
+  animation: cover-fallback 0s linear 4s forwards;
+}
+@keyframes cover-fallback {
+  to {
+    visibility: hidden;
+  }
+}
+
+.rip-a {
+  mask: url("/textures/rip-a.svg") 0 0 / 100% 100% no-repeat;
+}
+.rip-b {
+  mask: url("/textures/rip-b.svg") 0 0 / 100% 100% no-repeat;
+}
+.split-a {
+  mask: url("/textures/split-a.svg") 0 0 / 100% 100% no-repeat;
+}
+.split-b {
+  mask: url("/textures/split-b.svg") 0 0 / 100% 100% no-repeat;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
