@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T18:00:00+00:00",
+  "title": "Design System: Huurbaken",
+  "extensions": {
+    "colorMeta": {
+      "board-base": {
+        "role": "neutral",
+        "displayName": "Board Base",
+        "canonical": "#cdc8be",
+        "tonalRamp": [
+          "oklch(15% 0.006 85)",
+          "oklch(26% 0.008 85)",
+          "oklch(38% 0.009 85)",
+          "oklch(49% 0.011 85)",
+          "oklch(61% 0.012 85)",
+          "oklch(72% 0.014 85)",
+          "oklch(84% 0.014 85)",
+          "oklch(95% 0.013 85)"
+        ]
+      },
+      "board": {
+        "role": "neutral",
+        "displayName": "Paste Board",
+        "canonical": "#b9b4aa",
+        "tonalRamp": [
+          "oklch(15% 0.007 85)",
+          "oklch(26% 0.008 85)",
+          "oklch(38% 0.010 85)",
+          "oklch(49% 0.011 85)",
+          "oklch(61% 0.013 85)",
+          "oklch(72% 0.014 85)",
+          "oklch(84% 0.014 85)",
+          "oklch(95% 0.013 85)"
+        ]
+      },
+      "board-deep": {
+        "role": "neutral",
+        "displayName": "Board Deep",
+        "canonical": "#a59f93",
+        "tonalRamp": [
+          "oklch(15% 0.008 85)",
+          "oklch(26% 0.010 85)",
+          "oklch(38% 0.012 85)",
+          "oklch(49% 0.015 85)",
+          "oklch(61% 0.017 85)",
+          "oklch(72% 0.018 85)",
+          "oklch(84% 0.016 85)",
+          "oklch(95% 0.014 85)"
+        ]
+      },
+      "chalk": {
+        "role": "neutral",
+        "displayName": "Chalk Paper",
+        "canonical": "#ece8df",
+        "tonalRamp": [
+          "oklch(15% 0.005 87)",
+          "oklch(26% 0.006 87)",
+          "oklch(38% 0.007 87)",
+          "oklch(49% 0.009 87)",
+          "oklch(61% 0.010 87)",
+          "oklch(72% 0.011 87)",
+          "oklch(84% 0.012 87)",
+          "oklch(95% 0.013 87)"
+        ]
+      },
+      "chalk-2": {
+        "role": "neutral",
+        "displayName": "Chalk Pressed",
+        "canonical": "#e1dccf",
+        "tonalRamp": [
+          "oklch(15% 0.008 89)",
+          "oklch(26% 0.009 89)",
+          "oklch(38% 0.011 89)",
+          "oklch(49% 0.013 89)",
+          "oklch(61% 0.014 89)",
+          "oklch(72% 0.016 89)",
+          "oklch(84% 0.017 89)",
+          "oklch(95% 0.018 89)"
+        ]
+      },
+      "fibre": {
+        "role": "neutral",
+        "displayName": "Fibre White",
+        "canonical": "#f5f2eb",
+        "tonalRamp": [
+          "oklch(15% 0.004 87)",
+          "oklch(26% 0.005 87)",
+          "oklch(38% 0.006 87)",
+          "oklch(49% 0.006 87)",
+          "oklch(61% 0.007 87)",
+          "oklch(72% 0.008 87)",
+          "oklch(84% 0.009 87)",
+          "oklch(95% 0.010 87)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Poster Black",
+        "canonical": "#171615",
+        "tonalRamp": [
+          "oklch(15% 0.002 68)",
+          "oklch(26% 0.002 68)",
+          "oklch(38% 0.002 68)",
+          "oklch(49% 0.002 68)",
+          "oklch(61% 0.002 68)",
+          "oklch(72% 0.001 68)",
+          "oklch(84% 0.001 68)",
+          "oklch(95% 0.001 68)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#3b3834",
+        "tonalRamp": [
+          "oklch(15% 0.006 75)",
+          "oklch(26% 0.007 75)",
+          "oklch(38% 0.008 75)",
+          "oklch(49% 0.007 75)",
+          "oklch(61% 0.006 75)",
+          "oklch(72% 0.005 75)",
+          "oklch(84% 0.004 75)",
+          "oklch(95% 0.003 75)"
+        ]
+      },
+      "red": {
+        "role": "primary",
+        "displayName": "Listing Red",
+        "canonical": "#c4321f",
+        "tonalRamp": [
+          "oklch(15% 0.092 31)",
+          "oklch(26% 0.119 31)",
+          "oklch(38% 0.146 31)",
+          "oklch(49% 0.174 31)",
+          "oklch(61% 0.170 31)",
+          "oklch(72% 0.143 31)",
+          "oklch(84% 0.115 31)",
+          "oklch(95% 0.088 31)"
+        ]
+      },
+      "red-deep": {
+        "role": "primary",
+        "displayName": "Dried Red",
+        "canonical": "#9f2617",
+        "tonalRamp": [
+          "oklch(15% 0.094 31)",
+          "oklch(26% 0.118 31)",
+          "oklch(38% 0.142 31)",
+          "oklch(49% 0.153 31)",
+          "oklch(61% 0.130 31)",
+          "oklch(72% 0.106 31)",
+          "oklch(84% 0.082 31)",
+          "oklch(95% 0.058 31)"
+        ]
+      },
+      "indigo": {
+        "role": "secondary",
+        "displayName": "Faded Indigo",
+        "canonical": "#2f5486",
+        "tonalRamp": [
+          "oklch(15% 0.059 256)",
+          "oklch(26% 0.072 256)",
+          "oklch(38% 0.086 256)",
+          "oklch(49% 0.087 256)",
+          "oklch(61% 0.074 256)",
+          "oklch(72% 0.061 256)",
+          "oklch(84% 0.047 256)",
+          "oklch(95% 0.034 256)"
+        ]
+      },
+      "indigo-deep": {
+        "role": "secondary",
+        "displayName": "Indigo Deep",
+        "canonical": "#213d63",
+        "tonalRamp": [
+          "oklch(15% 0.058 257)",
+          "oklch(26% 0.067 257)",
+          "oklch(38% 0.073 257)",
+          "oklch(49% 0.064 257)",
+          "oklch(61% 0.054 257)",
+          "oklch(72% 0.045 257)",
+          "oklch(84% 0.036 257)",
+          "oklch(95% 0.026 257)"
+        ]
+      },
+      "wheat": {
+        "role": "tertiary",
+        "displayName": "Wheat Paste",
+        "canonical": "#d9b23c",
+        "tonalRamp": [
+          "oklch(15% 0.060 90)",
+          "oklch(26% 0.074 90)",
+          "oklch(38% 0.089 90)",
+          "oklch(49% 0.103 90)",
+          "oklch(61% 0.117 90)",
+          "oklch(72% 0.131 90)",
+          "oklch(84% 0.131 90)",
+          "oklch(95% 0.117 90)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only (plain promise, red second line); decorative posters scale far beyond it."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section and subpage titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Bill names, FAQ teaser, success message."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Step titles, buy rows, footer tagline."
+      },
+      "serif": {
+        "displayName": "Serif Layer",
+        "purpose": "Law statement, 'Not needed' stamp, asides."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Single support sentence under headlines, max 38rem."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy, up to 66ch."
+      },
+      "label": {
+        "displayName": "Bill Caption",
+        "purpose": "Courier print: captions, field labels, legal references."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "drop-shadow(0 14px 18px rgb(23 22 21 / 0.2))",
+        "purpose": "Ambient lift of a pasted sheet; applied as filter on the wrapper so it follows the torn mask."
+      },
+      {
+        "name": "fibre-rim-y",
+        "value": "drop-shadow(0 var(--fibre-w) 0 #f5f2eb) drop-shadow(0 calc(var(--fibre-w) * -1) 0 #f5f2eb)",
+        "purpose": "Exposed white paper fibre along top/bottom tears (2px / 2.5px / 3.5px by tear profile)."
+      },
+      {
+        "name": "fibre-rim-x",
+        "value": "drop-shadow(2.5px 0 0 #f5f2eb) drop-shadow(-2.5px 0 0 #f5f2eb)",
+        "purpose": "Fibre along left/right tears."
+      },
+      {
+        "name": "focus-halo",
+        "value": "0 0 0 6px #d9b23c (box-shadow) with 3px ink outline; slips use a wheat drop-shadow halo on their wrapper",
+        "purpose": "Keyboard focus."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "State transitions on slips, links, FAQ plus (0.2s colour, 0.35s transform)."
+      },
+      {
+        "name": "rip",
+        "value": "CustomEase M0,0 C0.32,0 0.42,0.18 0.56,0.5 0.68,0.78 0.82,1.03 1,1",
+        "purpose": "Accelerate-then-catch tear: the load-time TE KOOP cover ripped off the hero building print (~1.1s, rotations about -18deg/+12deg) and the scroll tear-away bills."
+      },
+      {
+        "name": "paste",
+        "value": "expo.out, 0.9-1.2s, stagger 0.07-0.09",
+        "purpose": "Sheets landing on the wall with a small random rotation."
+      },
+      {
+        "name": "slap",
+        "value": "back.out(1.6-1.8), 0.6-0.75s",
+        "purpose": "A bill slapped onto the wall: the hero Verhuurd bill after the rip, the doorbell-panel print on the law poster, the closing poster."
+      },
+      {
+        "name": "process-scrub",
+        "value": "ScrollTrigger scrub 0.6, power2.out",
+        "purpose": "Process steps pasted in sequence while pinned (desktop)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "motion-layer hidden unless html.motion; durations 0.01ms",
+        "purpose": "Content visible without JS or with reduced motion; rip cover self-hides after 4s as safety net."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ],
+    "tearProfiles": [
+      {
+        "name": "tv-1",
+        "depth": "18px",
+        "repeat": "1200px",
+        "fibre": "2.5px"
+      },
+      {
+        "name": "tv-2",
+        "depth": "24px",
+        "repeat": "1400px",
+        "fibre": "3.5px"
+      },
+      {
+        "name": "tv-3",
+        "depth": "14px",
+        "repeat": "900px",
+        "fibre": "2px"
+      },
+      {
+        "name": "slip",
+        "depth": "9px",
+        "repeat": "600px (vertical)",
+        "fibre": "n/a"
+      }
+    ],
+    "photoTreatment": {
+      "img": "filter: saturate(0.92) contrast(1.06) sepia(0.06)",
+      "screen": "radial-gradient dot (rgb(23 22 21 / .28), 3.5px pitch) + grain.svg, mix-blend-mode multiply, opacity .55",
+      "heroOverride": "filter: saturate(1) contrast(1.06) brightness(1.04)",
+      "purpose": "Colour photographs printed on poster paper, always mounted in a torn chalk or wheat sheet."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Slip",
+      "kind": "button",
+      "refersTo": "slip-red",
+      "description": "Red torn paper slip for the main action (header CTA, form submit).",
+      "html": "<span class=\"ds-slip-wrap\"><button class=\"ds-slip ds-slip-red\">Send my details <svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\"/></svg></button></span>",
+      "css": ".ds-slip{--slip:var(--ink,#171615);--slip-ink:var(--chalk,#ece8df);display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:3.25rem;padding:.7rem 1.9rem .6rem;background:var(--slip);color:var(--slip-ink);font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1;border:0;border-radius:0;cursor:pointer;text-decoration:none;-webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip svg{width:1.1em;height:1.1em;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip:hover{transform:translateY(-2px) rotate(-.6deg)}.ds-slip:hover svg{transform:translateX(4px)}.ds-slip:active{transform:none}.ds-slip:focus-visible{outline:none;--slip:var(--red,#c4321f)}.ds-slip-wrap:has(.ds-slip:focus-visible){filter:drop-shadow(3px 3px 0 #d9b23c) drop-shadow(-3px -3px 0 #d9b23c)}.ds-slip-red{--slip:var(--red,#c4321f)}.ds-slip-red:hover{--slip:var(--ink,#171615)}"
+    },
+    {
+      "name": "Ink Slip",
+      "kind": "button",
+      "refersTo": "slip-ink",
+      "description": "Default black slip; hovers to listing red.",
+      "html": "<span class=\"ds-slip-wrap\"><a href=\"#\" class=\"ds-slip ds-slip-ink\">Leave your details <svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\"/></svg></a></span>",
+      "css": ".ds-slip{--slip:var(--ink,#171615);--slip-ink:var(--chalk,#ece8df);display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:3.25rem;padding:.7rem 1.9rem .6rem;background:var(--slip);color:var(--slip-ink);font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1;border:0;border-radius:0;cursor:pointer;text-decoration:none;-webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip svg{width:1.1em;height:1.1em;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip:hover{transform:translateY(-2px) rotate(-.6deg)}.ds-slip:hover svg{transform:translateX(4px)}.ds-slip:active{transform:none}.ds-slip:focus-visible{outline:none;--slip:var(--red,#c4321f)}.ds-slip-wrap:has(.ds-slip:focus-visible){filter:drop-shadow(3px 3px 0 #d9b23c) drop-shadow(-3px -3px 0 #d9b23c)}.ds-slip-ink:hover{--slip:var(--red,#c4321f)}"
+    },
+    {
+      "name": "Chalk Slip",
+      "kind": "button",
+      "refersTo": "slip-chalk",
+      "description": "Chalk slip for use on a red or ink poster; hovers to wheat.",
+      "html": "<div style=\"background:#c4321f;padding:24px\"><span class=\"ds-slip-wrap\"><a href=\"#\" class=\"ds-slip ds-slip-chalk\">Leave your details <svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\"/></svg></a></span></div>",
+      "css": ".ds-slip{--slip:var(--ink,#171615);--slip-ink:var(--chalk,#ece8df);display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:3.25rem;padding:.7rem 1.9rem .6rem;background:var(--slip);color:var(--slip-ink);font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1;border:0;border-radius:0;cursor:pointer;text-decoration:none;-webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip svg{width:1.1em;height:1.1em;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip:hover{transform:translateY(-2px) rotate(-.6deg)}.ds-slip:hover svg{transform:translateX(4px)}.ds-slip:active{transform:none}.ds-slip:focus-visible{outline:none;--slip:var(--red,#c4321f)}.ds-slip-wrap:has(.ds-slip:focus-visible){filter:drop-shadow(3px 3px 0 #d9b23c) drop-shadow(-3px -3px 0 #d9b23c)}.ds-slip-chalk{--slip:var(--chalk,#ece8df);--slip-ink:var(--ink,#171615)}.ds-slip-chalk:hover{--slip:var(--wheat,#d9b23c)}"
+    },
+    {
+      "name": "Pressed Field",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Typed Courier label over a pressed chalk field with an ink underline.",
+      "html": "<label class=\"ds-field\"><span>Full name</span><input placeholder=\"Jan de Vries\"></label>",
+      "css": ".ds-field{display:grid;gap:.35rem;max-width:22rem}.ds-field span{font-family:var(--font-bill),'Courier Prime','Courier New',monospace;font-size:.8125rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#3b3834}.ds-field input{min-height:3rem;padding:.7rem .85rem;font:inherit;font-size:1.0625rem;color:#171615;background:color-mix(in srgb,#e1dccf 70%,white);border:0;border-bottom:2px solid #171615;border-radius:0;transition:background-color .2s,border-color .2s}.ds-field input::placeholder{color:#6b665e}.ds-field input:hover{background:color-mix(in srgb,#ece8df 60%,white)}.ds-field input:focus{outline:none;background:#fbf9f4;border-bottom-color:#c4321f;box-shadow:inset 0 -1px 0 #c4321f}.ds-field input:focus-visible{outline:2px solid #171615;outline-offset:2px}"
+    },
+    {
+      "name": "Property Type Choice",
+      "kind": "chip",
+      "refersTo": "choice-chip",
+      "description": "Dashed while open, solid ink once committed.",
+      "html": "<div class=\"ds-choice\"><input type=\"radio\" name=\"ds-pt\" id=\"ds-a\"><label for=\"ds-a\">House</label><input type=\"radio\" name=\"ds-pt\" id=\"ds-b\" checked><label for=\"ds-b\">Building</label><input type=\"radio\" name=\"ds-pt\" id=\"ds-c\"><label for=\"ds-c\">Other</label></div>",
+      "css": ".ds-choice{display:flex;gap:.5rem;flex-wrap:wrap;max-width:26rem}.ds-choice input{position:absolute;opacity:0;pointer-events:none}.ds-choice label{flex:1 1 5.5rem;display:flex;align-items:center;justify-content:center;min-height:2.9rem;padding:.5rem .75rem;border:2px dashed color-mix(in srgb,#171615 55%,transparent);font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-size:1.15rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:#171615;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}.ds-choice label:hover{border-color:#171615}.ds-choice input:checked+label{border-style:solid;border-color:#171615;background:#171615;color:#ece8df}.ds-choice input:focus-visible+label{outline:3px solid #d9b23c;outline-offset:2px}"
+    },
+    {
+      "name": "Torn Chalk Sheet",
+      "kind": "card",
+      "refersTo": "sheet-chalk",
+      "description": "The base surface: grained chalk paper torn top and bottom, fibre rim plus lift.",
+      "html": "<div class=\"ds-rim\"><div class=\"ds-sheet\"><h3 class=\"ds-sheet-h\">Vacant possession</h3><p><strong class=\"ds-sheet-s\">Not needed</strong> We buy with the tenants in place.</p></div></div>",
+      "css": ".ds-rim{filter:drop-shadow(0 2.5px 0 #f5f2eb) drop-shadow(0 -2.5px 0 #f5f2eb) drop-shadow(0 14px 18px rgb(23 22 21/.2));transform:rotate(-.8deg);max-width:30rem}.ds-sheet{background:#ece8df url(/textures/grain.svg);background-blend-mode:multiply;color:#171615;padding:2.75rem 2.25rem;-webkit-mask:linear-gradient(#000 0 0) center/100% calc(100% - 34px) no-repeat,url(/textures/tear-t.svg) top/1200px 18px repeat-x,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x;mask:linear-gradient(#000 0 0) center/100% calc(100% - 34px) no-repeat,url(/textures/tear-t.svg) top/1200px 18px repeat-x,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x}.ds-sheet-h{margin:0;font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:900;text-transform:uppercase;font-size:2.4rem;line-height:.9;color:#3b3834;text-decoration:line-through 4px #c4321f}.ds-sheet p{margin:1rem 0 0;color:#3b3834}.ds-sheet-s{font-family:var(--font-serif),Gloock,Georgia,serif;font-weight:400;font-size:1.6rem;color:#c4321f;margin-right:.75rem}"
+    },
+    {
+      "name": "Listing Poster",
+      "kind": "custom",
+      "refersTo": "sheet-red",
+      "description": "Decorative aria-hidden poster: oversize worn display word on a poster ink (hero TE KOOP cover and Te ko scrap, Verhuurd bill, Verkocht?, subpage posters), Courier caption.",
+      "html": "<div class=\"ds-poster-rim\" aria-hidden=\"true\"><div class=\"ds-poster\"><span class=\"ds-poster-w\">Te koop</span><span class=\"ds-poster-c\">Vrij opleverbaar · Bezichtiging op afspraak</span></div></div>",
+      "css": ".ds-poster-rim{filter:drop-shadow(0 2.5px 0 #f5f2eb) drop-shadow(0 14px 18px rgb(23 22 21/.2));transform:rotate(-2.5deg);max-width:24rem}.ds-poster{background:#c4321f url(/textures/grain.svg);background-blend-mode:multiply;color:#171615;padding:1.25rem 2rem 3rem;-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 17px) no-repeat,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 17px) no-repeat,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x}.ds-poster-w{display:block;font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:900;text-transform:uppercase;font-size:6rem;line-height:.8}.ds-poster-c{display:block;margin-top:.75rem;font-family:var(--font-bill),'Courier Prime',monospace;font-size:.8125rem;letter-spacing:.04em;text-transform:uppercase}"
+    },
+    {
+      "name": "Header Strip",
+      "kind": "nav",
+      "refersTo": "sheet-chalk",
+      "description": "Chalk strip torn at the bottom: logo, display-face links, red small slip.",
+      "html": "<nav class=\"ds-nav\"><strong class=\"ds-nav-logo\">Huurbaken</strong><a href=\"#\" aria-current=\"page\">How it works</a><a href=\"#\">About</a><a href=\"#\">FAQ</a><span class=\"ds-slip-wrap\"><a href=\"#\" class=\"ds-slip ds-slip-red ds-slip-sm\">Leave your details <svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"square\" aria-hidden=\"true\"><path d=\"M3 10h13M11 4.5 16.5 10 11 15.5\"/></svg></a></span></nav>",
+      "css": ".ds-slip{--slip:var(--ink,#171615);--slip-ink:var(--chalk,#ece8df);display:inline-flex;align-items:center;justify-content:center;gap:.75rem;min-height:3.25rem;padding:.7rem 1.9rem .6rem;background:var(--slip);color:var(--slip-ink);font-family:var(--font-display),'Big Shoulders','Arial Narrow',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;line-height:1;border:0;border-radius:0;cursor:pointer;text-decoration:none;-webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;mask:linear-gradient(#000 0 0) center/calc(100% - 16px) 100% no-repeat,url(/textures/tear-l.svg) left/9px 600px repeat-y,url(/textures/tear-r.svg) right/9px 600px repeat-y;transition:background-color .2s cubic-bezier(.16,1,.3,1),transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip svg{width:1.1em;height:1.1em;transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-slip:hover{transform:translateY(-2px) rotate(-.6deg)}.ds-slip:hover svg{transform:translateX(4px)}.ds-slip:active{transform:none}.ds-slip:focus-visible{outline:none;--slip:var(--red,#c4321f)}.ds-slip-wrap:has(.ds-slip:focus-visible){filter:drop-shadow(3px 3px 0 #d9b23c) drop-shadow(-3px -3px 0 #d9b23c)}.ds-slip-red{--slip:#c4321f}.ds-slip-red:hover{--slip:#171615}.ds-slip-sm{min-height:2.6rem;font-size:1.05rem;padding:.55rem 1.35rem .45rem}.ds-nav{display:flex;align-items:center;gap:2rem;padding:1rem 1.5rem 1.6rem;background:#ece8df url(/textures/grain.svg);background-blend-mode:multiply;-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 17px) no-repeat,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - 17px) no-repeat,url(/textures/tear-b.svg) bottom/1200px 18px repeat-x}.ds-nav a:not(.ds-slip){font-family:var(--font-display),'Big Shoulders',sans-serif;font-weight:800;font-size:1.3rem;text-transform:uppercase;letter-spacing:.03em;color:#171615;text-decoration:none;text-underline-offset:.35em;transition:color .2s}.ds-nav a:not(.ds-slip):hover{color:#c4321f}.ds-nav a[aria-current]{text-decoration:underline 3px #c4321f}.ds-nav-logo{font-family:var(--font-display),'Big Shoulders',sans-serif;font-weight:900;font-size:1.6rem;text-transform:uppercase;margin-right:auto}.ds-nav .ds-slip-wrap{margin-left:auto}"
+    },
+    {
+      "name": "Poster Print",
+      "kind": "card",
+      "refersTo": "sheet-chalk",
+      "description": "A colour photograph mounted in a torn chalk sheet: lightly muted, faint 3.5px dot screen and grain multiplied at 55%, Courier caption.",
+      "html": "<figure class=\"ds-print-fig\"><div class=\"ds-print-rim\"><div class=\"ds-print-sheet\"><div class=\"ds-print\"><img src=\"/images/apartment-block.jpg\" alt=\"A rented apartment building\"></div></div></div><figcaption class=\"ds-print-cap\">Illustrative photo, not a Huurbaken property.</figcaption></figure>",
+      "css": ".ds-print-fig{margin:0;max-width:20rem}.ds-print-rim{filter:drop-shadow(0 3.5px 0 #f5f2eb) drop-shadow(0 -3.5px 0 #f5f2eb) drop-shadow(0 14px 18px rgb(23 22 21/.2));transform:rotate(1.8deg);transition:transform .35s cubic-bezier(.16,1,.3,1)}.ds-print-fig:hover .ds-print-rim{transform:rotate(.6deg) translateY(-2px)}.ds-print-sheet{background:#ece8df url(/textures/grain.svg);background-blend-mode:multiply;padding:1.75rem 1rem 1.5rem;-webkit-mask:linear-gradient(#000 0 0) center/100% calc(100% - 46px) no-repeat,url(/textures/tear-t2.svg) top/1400px 24px repeat-x,url(/textures/tear-b2.svg) bottom/1400px 24px repeat-x;mask:linear-gradient(#000 0 0) center/100% calc(100% - 46px) no-repeat,url(/textures/tear-t2.svg) top/1400px 24px repeat-x,url(/textures/tear-b2.svg) bottom/1400px 24px repeat-x}.ds-print{position:relative;overflow:hidden;isolation:isolate;aspect-ratio:4/5;background:#ece8df}.ds-print img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.92) contrast(1.06) sepia(.06)}.ds-print::after{content:\"\";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,rgb(23 22 21/.28) 0 .6px,transparent 1px) 0 0/3.5px 3.5px,url(/textures/grain.svg);mix-blend-mode:multiply;opacity:.55}.ds-print-cap{margin-top:.75rem;font-family:var(--font-bill),'Courier Prime','Courier New',monospace;font-size:.8125rem;letter-spacing:.04em;line-height:1.45;color:#3b3834}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Torn Hoarding",
+    "overview": "The site is a street hoarding: a grey paste board layered with printed bills. The public listing (a red TE KOOP poster) is pasted over the building and gets ripped off, leaving a \"Verhuurd\" bill and a scrap of the old listing beside the Huurbaken offer. Every surface is a piece of paper. It is inked in one of five poster colours, grained, torn on at least one edge, rimmed with exposed white fibre, and pasted slightly off-square. Nothing floats on the page as a card; each sheet is stuck to the wall.\n\nDensity is poster density. Display type is huge, condensed and set tight. Sheets overlap their neighbours and turn by a degree or two. Reading copy sits on calm chalk sheets with a generous measure, so the loud layer and the reading layer never compete. The motion follows the same idea: on load the TE KOOP listing rips off the building photo in two pieces, and as you scroll each \"not needed\" listing bill tears in half and drops away. Torn layers stay torn.\n\nThe direction rejects the photo-hero plus valuation-card real-estate page. Photographs are colour prints on poster paper: pasted on a torn sheet, lightly muted, with a faint dot screen and grain pressed into them. They are never clean full-bleed imagery.",
+    "keyCharacteristics": [
+      "Paste-grey board ground with paper grain multiplied over it.",
+      "Every content surface is a torn, grained poster sheet in one of five inks: chalk, red, indigo, ink, wheat.",
+      "Torn edges are SVG masks in three profiles, rimmed with a fibre-white drop-shadow and a soft lift.",
+      "Condensed heavy uppercase display (Big Shoulders 900), a Gloock serif voice, Archivo body, Courier Prime bill captions.",
+      "Photographs print in colour on poster paper, mounted on torn chalk or wheat sheets, never full-bleed.",
+      "Small rotations (roughly -3deg to +5deg) and overlaps stand in for a rigid grid.",
+      "Buttons are torn paper slips. No radius anywhere."
+    ],
+    "rules": [
+      {
+        "name": "The Whole Sheet Rule",
+        "body": "A colour arrives as a whole sheet of ink: a poster, a slip, a band. Red, indigo and wheat never show up as tinted backgrounds, gradients or thin decorative accents on chalk. The exceptions are functional red: strike-through lines, link underlines, focus and error edges.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fibre Is Not Paper Rule",
+        "body": "Fibre white only exists where paper has been torn. If it shows up as a background, the material has stopped making sense.",
+        "section": "colors"
+      },
+      {
+        "name": "The Printed Photo Rule",
+        "body": "A photograph is a colour print on the paper it is pasted with. It is lightly muted (saturate .92, contrast 1.06, sepia .06), and a faint dot screen (3.5px) plus grain is multiplied over it at 55%, so it sits in the paper rather than on it. The hero building print is the one exception: full saturation with a slight brightness lift (contrast 1.06, brightness 1.04), still under the same screen.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "A heading is either condensed black uppercase (Big Shoulders) or the Gloock serif, and never a mix of the two inside one heading. The serif is kept for statements of law and short human asides.",
+        "section": "typography"
+      },
+      {
+        "name": "The Typed Print Rule",
+        "body": "Courier Prime only appears in the small print layer: captions on bills and photos, field labels, legal references. It never sets a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mask-Follows-Shadow Rule",
+        "body": "Shadows are `filter: drop-shadow` on a wrapper so they follow the torn silhouette. `box-shadow` on a torn sheet would draw a rectangle under ragged paper, so it is never used there.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** build every content surface as a torn sheet: one ink, grain multiplied, a torn edge, a fibre rim, and lift when it sits on the board.",
+      "**Do** rotate pasted sheets by small amounts (-3deg to +5deg) and overlap them. Mobile sheets that hold content stay square.",
+      "**Do** set headings in Big Shoulders 900 uppercase at line-height 0.86 to 0.95, and keep the Gloock serif for law and short asides.",
+      "**Do** make every primary action a red torn slip with a trailing arrow.",
+      "**Do** vary tear profiles between neighbouring sheets (three profiles exist).",
+      "**Do** gate decorative motion layers behind the `motion` class so content is fully visible without JavaScript or with reduced motion.",
+      "**Do** keep reading copy on chalk in Ink Soft, at 38rem for leads and up to 66ch for prose."
+    ],
+    "donts": [
+      "**Don't** round corners. Radius is 0 throughout.",
+      "**Don't** use `box-shadow` for elevation on torn sheets. Use wrapper drop-shadows that follow the mask.",
+      "**Don't** run a photograph full-bleed or unmounted. Every photo is a colour print on a torn sheet, under the faint dot screen and grain.",
+      "**Don't** introduce colours outside the five inks and the board greys, and don't use gradients or tinted washes of red, indigo or wheat (error states excepted).",
+      "**Don't** set headings in Courier Prime or Archivo.",
+      "**Don't** let a listing poster carry real content. Posters are aria-hidden decoration."
+    ]
+  }
+}
