@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "title": "Huurbaken — Wij kopen verhuurde woningen en gebouwen. Huurders blijven.",
+    "description": "Verkoop uw verhuurde woning of appartementengebouw rechtstreeks aan Huurbaken. Geen leegstand, geen bezichtigingen, geen advertentie. Laat uw gegevens achter en wij bellen u."
+  },
+  "nav": {
+    "how": "Zo werkt het",
+    "about": "Over ons",
+    "faq": "Vragen",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "cta": "Gegevens achterlaten",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "home": "Huurbaken home",
+    "skip": "Naar de inhoud"
+  },
+  "lang": {
+    "nl": "NL",
+    "en": "EN",
+    "label": "Taal",
+    "nlFull": "Nederlands",
+    "enFull": "English"
+  },
+  "home": {
+    "headline": "Wij kopen verhuurde woningen en gebouwen.",
+    "support": "Verkoop uw verhuurde pand rechtstreeks aan Huurbaken: geen leegstand, geen bezichtigingen, geen advertentie. Laat uw gegevens achter, dan bellen wij u.",
+    "formTitle": "Begin met uw gegevens",
+    "formNote": "Wij bellen u terug om het door te nemen. Vrijblijvend.",
+    "posterCaption": "Straatposters ter illustratie.",
+    "headlineAccent": "Uw huurders blijven.",
+    "photoAlt": "Een verhuurd appartementengebouw met bakstenen gevel en boogvormige winkelpuien"
+  },
+  "notNeeded": {
+    "title": "Alles wat een verkoop vraagt. Hier niet nodig.",
+    "intro": "Een openbare verkoop van een verhuurd pand betekent meestal: woningen leeg krijgen, de deuren openzetten en wachten. Wij kopen het gebouw zoals het is, met huurders en al.",
+    "label": "Niet nodig",
+    "items": [
+      {
+        "bill": "Leeg opleveren",
+        "reason": "Wij kopen met de huurders erin. Niemand hoeft te vertrekken en u wacht niet tot woningen leegkomen."
+      },
+      {
+        "bill": "Bezichtigingen",
+        "reason": "Geen vreemden door de woningen van uw huurders. Wij bekijken het pand samen met u, op afspraak."
+      },
+      {
+        "bill": "Een bord voor het raam",
+        "reason": "Geen openbare advertentie, geen vragen van de buren. De verkoop blijft tussen u en ons."
+      },
+      {
+        "bill": "Foto's en plattegronden voor de advertentie",
+        "reason": "Wij hebben feiten nodig, geen marketing. Een korte omschrijving en de huurlijst zijn genoeg om te beginnen."
+      },
+      {
+        "bill": "Maanden te koop staan",
+        "reason": "Vanaf het eerste gesprek heeft u één koper. U bepaalt het tempo."
+      }
+    ],
+    "photoAlt": "Een 'te koop'-bord van een makelaar, weggegooid in een prullenbak",
+    "photoCaption": "Een te-koopbord, afgedankt. Foto: Gijs Bolmeijer, CC BY-SA 4.0."
+  },
+  "process": {
+    "title": "Drie stappen. Eén koper.",
+    "intro": "Van het eerste telefoontje tot de notaris spreekt u dezelfde mensen.",
+    "more": "Lees het hele proces",
+    "steps": [
+      {
+        "title": "U laat uw gegevens achter",
+        "body": "Naam, hoe we u bereiken, waar het pand staat en wat voor pand het is. Meer vragen we niet om te beginnen."
+      },
+      {
+        "title": "Wij bekijken het pand",
+        "body": "We bellen u, vragen naar de woningen, de huren en de staat, en komen op afspraak langs zonder uw huurders te storen."
+      },
+      {
+        "title": "U krijgt een bod",
+        "body": "Past het, dan ontvangt u een schriftelijk bod. U beslist. Gaat u akkoord, dan loopt de verkoop via de notaris en lopen de huurcontracten gewoon door."
+      }
+    ]
+  },
+  "law": {
+    "titleNl": "Koop breekt geen huur.",
+    "titleDe": "Kauf bricht nicht Miete.",
+    "translation": "Verkoop beëindigt geen huurcontract.",
+    "refs": "Art. 7:226 Burgerlijk Wetboek · § 566 Duits BGB",
+    "body": "In Nederland en in Duitsland gaat een huurovereenkomst bij verkoop over op de nieuwe eigenaar: dezelfde huur, dezelfde voorwaarden, dezelfde rechten. Huurbaken koopt precies op die basis. Voor uw huurders verandert alleen aan wie zij de huur betalen.",
+    "photoCaption": "Foto's ter illustratie, geen panden van Huurbaken.",
+    "bellsAlt": "Een groot belpaneel van een appartementengebouw met rijen naambordjes",
+    "bellsCaption": "Dezelfde namen op de bel."
+  },
+  "buy": {
+    "title": "Wat wij kopen",
+    "intro": "Woningen met huurders erin, van één verhuurd huis tot een heel gebouw.",
+    "items": [
+      {
+        "name": "Verhuurde huizen",
+        "note": "Tussenwoning, twee-onder-een-kap of vrijstaand, verhuurd aan een huishouden."
+      },
+      {
+        "name": "Appartementengebouwen",
+        "note": "Kleine en middelgrote complexen, geheel of deels verhuurd."
+      },
+      {
+        "name": "Gemengde panden",
+        "note": "Woningen boven, een winkel of kantoor op de begane grond."
+      },
+      {
+        "name": "Losse appartementen",
+        "note": "Een verhuurde woning in een groter gebouw."
+      },
+      {
+        "name": "Kleine portefeuilles",
+        "note": "Meerdere verhuurde adressen, samen verkocht."
+      }
+    ],
+    "condition": "Ouder pand, achterstallig onderhoud, wisselende huren? Vertel het ons toch. Wij bekijken elke situatie.",
+    "photoCaption": "Foto's ter illustratie via Wikimedia Commons, geen panden van Huurbaken."
+  },
+  "faqTeaser": {
+    "title": "Eigenaren vragen vaak",
+    "all": "Alle vragen"
+  },
+  "close": {
+    "title": "Uw pand. Uw beslissing.",
+    "body": "Laat uw gegevens achter en wij bellen u om het door te nemen. Past het niet, dan hoort u dat ook van ons.",
+    "cta": "Gegevens achterlaten"
+  },
+  "form": {
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "city": "Plaats van het pand",
+    "propertyType": "Wat bezit u?",
+    "propertyTypes": {
+      "house": "Huis",
+      "building": "Gebouw",
+      "other": "Anders"
+    },
+    "units": "Aantal verhuurde eenheden",
+    "unitsHint": "Een schatting is prima",
+    "notes": "Wat moeten we nog weten?",
+    "notesPlaceholder": "Huurcontracten, timing, vragen…",
+    "submit": "Verstuur mijn gegevens",
+    "submitting": "Versturen…",
+    "successTitle": "Ontvangen. Wij bellen u.",
+    "successBody": "Dank u, {name}. In een echte omgeving zou Huurbaken nu contact met u opnemen over uw pand in {city}. Deze demo bevestigt alleen dat het formulier werkt; er is niets verstuurd.",
+    "again": "Nog een versturen",
+    "errorRequired": "Vul dit veld in.",
+    "errorName": "Vul uw naam in.",
+    "errorEmail": "Dit e-mailadres klopt niet. Controleer of er een @ of punt ontbreekt.",
+    "errorPhone": "Vul een telefoonnummer in zodat we u kunnen terugbellen.",
+    "errorCity": "Laat ons weten waar het pand staat.",
+    "errorSummary": "Een paar velden hebben uw aandacht nodig.",
+    "privacyNote": "Wij gebruiken uw gegevens alleen om contact met u op te nemen over een mogelijke verkoop.",
+    "privacyLink": "Privacy",
+    "demo": "Demoformulier: alleen testgegevens, er verlaat niets uw browser.",
+    "contact": "Telefoon / e-mail",
+    "errorContact": "Vul een telefoonnummer of e-mailadres in zodat we u kunnen bereiken."
+  },
+  "howPage": {
+    "title": "Zo verloopt een verkoop aan Huurbaken",
+    "lead": "Eén koper, één aanspreekpunt, en de huurcontracten lopen ongewijzigd door. Dit gebeurt er, stap voor stap.",
+    "steps": [
+      {
+        "title": "U laat uw gegevens achter",
+        "body": "Via het formulier of per e-mail. We vragen uw naam, telefoon, e-mail, de plaats en het soort pand. Genoeg om te beginnen.",
+        "you": "Twee minuten"
+      },
+      {
+        "title": "Eerste gesprek",
+        "body": "We bellen u om het pand te begrijpen: aantal woningen, huidige huren, soort contracten, staat van onderhoud en wat u wilt bereiken.",
+        "you": "Een gesprek"
+      },
+      {
+        "title": "Stukken en bezoek",
+        "body": "U deelt de huurlijst en de basisstukken die u heeft. We komen op afspraak langs en spreken met u af hoe en wanneer huurders worden geïnformeerd.",
+        "you": "Huurlijst en stukken"
+      },
+      {
+        "title": "Schriftelijk bod",
+        "body": "Past het pand, dan ontvangt u een schriftelijk bod met prijs en voorwaarden. Neem de tijd, vraag uw adviseur, vraag ons alles.",
+        "you": "Uw beslissing"
+      },
+      {
+        "title": "Notaris en overdracht",
+        "body": "Gaat u akkoord, dan loopt de overdracht via de notaris. De huurcontracten gaan ongewijzigd over op Huurbaken en wij laten de huurders weten wie hun nieuwe verhuurder is.",
+        "you": "Een handtekening"
+      }
+    ],
+    "tenantsTitle": "Wat uw huurders merken",
+    "tenantsBody": "Heel weinig, en dat is de bedoeling. Hun contract, huur en borg blijven gelijk. Na de overdracht krijgen zij een brief met de gegevens van Huurbaken en waar ze de huur betalen. Dat is alles.",
+    "needTitle": "Wat ons helpt",
+    "need": [
+      "Adres en soort pand",
+      "Aantal woningen en huidige huren (de huurlijst)",
+      "Soort huurcontracten en ingangsdata, als u die heeft",
+      "Bekende onderhoudspunten: eerlijk is beter dan perfect"
+    ],
+    "cta": "Gegevens achterlaten"
+  },
+  "aboutPage": {
+    "title": "Een directe koper voor verhuurd vastgoed",
+    "lead": "Huurbaken is een fictief Duits bedrijf, gemaakt voor deze opdracht. Het idee erachter is echt genoeg: eigenaren van verhuurd vastgoed verdienen een manier om te verkopen zonder het pand leeg te maken of een openbare campagne te voeren.",
+    "blocks": [
+      {
+        "title": "Waarom verhuurd",
+        "body": "De meeste kopers willen een leeg pand. Dat dwingt eigenaren tot opzeggingen, maanden leegstand en renovatie voordat ze kunnen verkopen. Wij beginnen aan de andere kant: het gebouw mét huurders is precies wat wij willen kopen."
+      },
+      {
+        "title": "Hoe wij werken",
+        "body": "Eén team van het eerste gesprek tot de notaris. Duidelijke vragen, een schriftelijk bod, geen druk. Past een pand niet, dan zeggen we dat snel."
+      },
+      {
+        "title": "Voor wie",
+        "body": "Particuliere verhuurders, erfgenamen van een verhuurd huis, eigenaren die willen vereenvoudigen of stoppen met verhuren, en de adviseurs die hen helpen."
+      }
+    ],
+    "note": "Alle namen, teksten, het merk en de procesbeschrijvingen op deze site zijn illustratieve testinhoud.",
+    "creditsTitle": "Fotoverantwoording",
+    "creditsNote": "Alle foto's zijn ter illustratie en tonen geen panden van Huurbaken."
+  },
+  "faqPage": {
+    "title": "Vragen van eigenaren",
+    "lead": "Korte antwoorden op de vragen die we het vaakst horen. Staat uw vraag er niet bij? Laat uw gegevens achter en vraag het ons direct.",
+    "groups": [
+      {
+        "title": "Huurders",
+        "items": [
+          {
+            "q": "Moeten mijn huurders vertrekken?",
+            "a": "Nee. Wij kopen met de huurders erin. Hun contracten lopen door met Huurbaken als nieuwe verhuurder, op dezelfde voorwaarden."
+          },
+          {
+            "q": "Wanneer horen de huurders het?",
+            "a": "Dat spreken we met u af. Meestal krijgen huurders na de overdracht een brief met de gegevens van de nieuwe verhuurder en de betaalgegevens."
+          },
+          {
+            "q": "Gaan jullie de huur verhogen?",
+            "a": "De bestaande contracten gaan ongewijzigd over. Latere wijzigingen volgen het contract en het geldende huurrecht, zoals bij elke verhuurder."
+          }
+        ]
+      },
+      {
+        "title": "De verkoop",
+        "items": [
+          {
+            "q": "Kopen jullie ook panden met achterstallig onderhoud?",
+            "a": "Ja, vertel ons erover. De staat van het pand is onderdeel van het gesprek, geen reden om het te stoppen."
+          },
+          {
+            "q": "Heb ik een makelaar nodig?",
+            "a": "Nee, u spreekt direct met ons. U bent altijd vrij om een eigen adviseur of jurist mee te nemen."
+          },
+          {
+            "q": "Zit ik ergens aan vast als ik mijn gegevens achterlaat?",
+            "a": "Nee. Uw gegevens achterlaten betekent alleen dat wij contact met u mogen opnemen. U beslist bij elke stap of u verder wilt."
+          },
+          {
+            "q": "Hoe komt de prijs tot stand?",
+            "a": "We kijken naar ligging, huren, soort contracten, staat en het gebouw als geheel, en zetten dat in een schriftelijk bod dat u met uw eigen adviseur kunt controleren."
+          }
+        ]
+      },
+      {
+        "title": "Uw gegevens",
+        "items": [
+          {
+            "q": "Wat gebeurt er met de informatie die ik stuur?",
+            "a": "In een echte omgeving zou die alleen gebruikt worden om contact met u op te nemen over een mogelijke verkoop. Op deze demosite wordt niets verstuurd of opgeslagen."
+          }
+        ]
+      }
+    ]
+  },
+  "contactPage": {
+    "title": "Laat uw gegevens achter",
+    "lead": "Vertel ons wie u bent en wat u bezit. Wij bellen u terug om het door te nemen.",
+    "nextTitle": "Wat er daarna gebeurt",
+    "next": [
+      "We bellen u, meestal om een paar vragen over het pand te stellen.",
+      "Past het, dan plannen we een bezoek op afspraak.",
+      "U ontvangt een schriftelijk bod en beslist in uw eigen tempo."
+    ],
+    "emailLabel": "Liever e-mail?",
+    "email": "hallo@huurbaken.example"
+  },
+  "privacyPage": {
+    "title": "Privacy",
+    "lead": "Dit is een demonstratiesite. De formulieren testen alleen de interface.",
+    "sections": [
+      {
+        "title": "Wat deze demo doet",
+        "body": "Niets wat u in een formulier typt verlaat uw browser. Er is geen CRM, e-maildienst, analytics of tracking aan deze site gekoppeld."
+      },
+      {
+        "title": "Wat een echte versie zou beschrijven",
+        "body": "Welke gegevens worden verzameld, waarom (om contact met u op te nemen over een mogelijke verkoop), de grondslag, hoe lang ze worden bewaard, wie ze verwerkt, en uw rechten op inzage, correctie en verwijdering onder de AVG."
+      },
+      {
+        "title": "Contact",
+        "body": "Vragen over privacy zouden naar privacy@huurbaken.example gaan. Dat adres is fictief, net als het bedrijf."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Deze poster is al afgescheurd.",
+    "body": "De pagina die u zoekt is er niet, of was er nooit.",
+    "home": "Terug naar het begin"
+  },
+  "footer": {
+    "tagline": "Wij kopen verhuurde woningen en gebouwen. Huurders blijven.",
+    "fictional": "Huurbaken is een fictief bedrijf, gemaakt voor een ontwerpopdracht.",
+    "rights": "© {year} Huurbaken",
+    "pages": "Pagina's",
+    "contact": "Contact",
+    "photos": "Fotoverantwoording"
+  }
+}

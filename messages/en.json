@@ -1,0 +1,319 @@
+{
+  "meta": {
+    "title": "Huurbaken — We buy rented homes and buildings. Tenants stay.",
+    "description": "Sell your rented house or apartment building directly to Huurbaken. No vacancy, no viewings, no listing. Leave your details and we will call you."
+  },
+  "nav": {
+    "how": "How it works",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "cta": "Leave your details",
+    "menu": "Menu",
+    "close": "Close",
+    "home": "Huurbaken home",
+    "skip": "Skip to content"
+  },
+  "lang": {
+    "nl": "NL",
+    "en": "EN",
+    "label": "Language",
+    "nlFull": "Nederlands",
+    "enFull": "English"
+  },
+  "home": {
+    "headline": "We buy rented homes and buildings.",
+    "support": "Sell your occupied property directly to Huurbaken: no vacancy, no viewings, no listing. Leave your details and we'll call you.",
+    "formTitle": "Start with your details",
+    "formNote": "We call you back to talk it through. No obligation.",
+    "posterCaption": "Street posters are illustrative.",
+    "headlineAccent": "Your tenants stay.",
+    "photoAlt": "A rented apartment building with brick facade and arched shopfronts"
+  },
+  "notNeeded": {
+    "title": "Everything a listing needs. None of it here.",
+    "intro": "A public sale of a rented building usually means emptying units, opening the doors and waiting. We buy the building as it is, tenants and all.",
+    "label": "Not needed",
+    "items": [
+      {
+        "bill": "Vacant possession",
+        "reason": "We buy with the tenants in place. Nobody has to leave, and you do not wait for units to empty."
+      },
+      {
+        "bill": "Open viewings",
+        "reason": "No strangers walking through your tenants' homes. We review the building with you, by appointment."
+      },
+      {
+        "bill": "A sign in the window",
+        "reason": "No public listing, no advertisement, no neighbours asking questions. The sale stays between you and us."
+      },
+      {
+        "bill": "Photos and floor plans for the ads",
+        "reason": "We need facts, not marketing. A short description and the rent roll get the conversation going."
+      },
+      {
+        "bill": "Months on the market",
+        "reason": "You deal with one buyer from the first call. You decide the pace."
+      }
+    ],
+    "photoAlt": "A real-estate 'for sale' sign dumped in a public waste bin",
+    "photoCaption": "A 'Te koop' sign, discarded. Photo: Gijs Bolmeijer, CC BY-SA 4.0."
+  },
+  "process": {
+    "title": "Three steps. One buyer.",
+    "intro": "From the first call to the notary you deal with the same people.",
+    "more": "Read the full process",
+    "steps": [
+      {
+        "title": "You leave your details",
+        "body": "Name, how to reach you, where the property is and what kind it is. That is all we ask to start."
+      },
+      {
+        "title": "We look at the building",
+        "body": "We call you, ask about the units, the rents and the condition, and visit by appointment, without disturbing your tenants."
+      },
+      {
+        "title": "You get an offer",
+        "body": "If it fits, you receive a written offer. You decide. If you accept, the sale goes through the notary and the leases simply continue."
+      }
+    ]
+  },
+  "law": {
+    "titleNl": "Koop breekt geen huur.",
+    "titleDe": "Kauf bricht nicht Miete.",
+    "translation": "A sale does not break a lease.",
+    "refs": "Art. 7:226 Dutch Civil Code · § 566 German Civil Code (BGB)",
+    "body": "In the Netherlands and in Germany, a lease passes to the new owner when a rented property is sold: same rent, same terms, same rights. Huurbaken buys on exactly that basis. For your tenants, the only thing that changes is who they send the rent to.",
+    "photoCaption": "Illustrative photos, not Huurbaken properties.",
+    "bellsAlt": "A large apartment-building doorbell panel with rows of name tags",
+    "bellsCaption": "Same names on the bell."
+  },
+  "buy": {
+    "title": "What we buy",
+    "intro": "Residential property with tenants in it, from one rented house to a whole building.",
+    "items": [
+      {
+        "name": "Rented houses",
+        "note": "Terraced, semi-detached or detached, let to a household."
+      },
+      {
+        "name": "Apartment buildings",
+        "note": "Small and mid-sized blocks, fully or partly let."
+      },
+      {
+        "name": "Mixed-use buildings",
+        "note": "Flats above, a shop or office at street level."
+      },
+      {
+        "name": "Single apartments",
+        "note": "A rented flat within a larger building."
+      },
+      {
+        "name": "Small portfolios",
+        "note": "Several rented addresses, sold together."
+      }
+    ],
+    "condition": "Older building, overdue maintenance, mixed rents? Tell us anyway. We look at every situation.",
+    "photoCaption": "Illustrative photos from Wikimedia Commons, not Huurbaken properties."
+  },
+  "faqTeaser": {
+    "title": "Owners usually ask",
+    "all": "All questions"
+  },
+  "close": {
+    "title": "Your building. Your call.",
+    "body": "Leave your details and we will call you to talk it through. If it doesn't fit, you will hear that from us too.",
+    "cta": "Leave your details"
+  },
+  "form": {
+    "name": "Full name",
+    "email": "Email",
+    "phone": "Phone",
+    "city": "Town or city of the property",
+    "propertyType": "What do you own?",
+    "propertyTypes": {
+      "house": "House",
+      "building": "Building",
+      "other": "Other"
+    },
+    "units": "Number of rented units",
+    "unitsHint": "An estimate is fine",
+    "notes": "Anything we should know?",
+    "notesPlaceholder": "Tenancies, timing, questions…",
+    "submit": "Send my details",
+    "submitting": "Sending…",
+    "successTitle": "Received. We'll call you.",
+    "successBody": "Thank you, {name}. In a live setup Huurbaken would now contact you about your property in {city}. This demo only confirms that the form works; nothing has been sent.",
+    "again": "Send another",
+    "errorRequired": "Please fill this in.",
+    "errorName": "Please enter your name.",
+    "errorEmail": "That email address doesn't look right. Check for a missing @ or dot.",
+    "errorPhone": "Enter a phone number so we can call you back.",
+    "errorCity": "Tell us where the property is.",
+    "errorSummary": "A few fields need your attention.",
+    "privacyNote": "We only use your details to contact you about a possible sale.",
+    "privacyLink": "Privacy",
+    "demo": "Demo form: test data only, nothing leaves your browser.",
+    "contact": "Phone or email",
+    "errorContact": "Enter a phone number or an email address so we can reach you."
+  },
+  "howPage": {
+    "title": "How a sale with Huurbaken works",
+    "lead": "One buyer, one line of contact, and the leases continue unchanged. Here is what happens, step by step.",
+    "steps": [
+      {
+        "title": "You leave your details",
+        "body": "Use the form or send an email. We ask for your name, phone, email, the town and the type of property. That's enough to start.",
+        "you": "Two minutes"
+      },
+      {
+        "title": "First call",
+        "body": "We call you to understand the building: number of units, current rents, lease types, condition and what you would like to achieve.",
+        "you": "A conversation"
+      },
+      {
+        "title": "Documents and a visit",
+        "body": "You share the rent roll and the basic paperwork you have. We visit by appointment and agree with you how and when tenants are informed.",
+        "you": "Rent roll and paperwork"
+      },
+      {
+        "title": "Written offer",
+        "body": "If the building fits, you receive a written offer with the price and conditions. Take your time, ask your advisor, ask us anything.",
+        "you": "Your decision"
+      },
+      {
+        "title": "Notary and handover",
+        "body": "If you accept, the transfer goes through a notary. The leases pass to Huurbaken unchanged, and we tell the tenants who their new landlord is.",
+        "you": "A signature"
+      }
+    ],
+    "tenantsTitle": "What your tenants notice",
+    "tenantsBody": "Very little, by design. Their lease, rent and deposit stay the same. After the transfer they receive a letter with Huurbaken's details and where to pay the rent. That's it.",
+    "needTitle": "What helps us",
+    "need": [
+      "Address and type of the property",
+      "Number of units and current rents (the rent roll)",
+      "Lease types and start dates, if you have them",
+      "Known maintenance issues: honest is better than perfect"
+    ],
+    "cta": "Leave your details"
+  },
+  "aboutPage": {
+    "title": "A direct buyer for rented property",
+    "lead": "Huurbaken is a fictional German company created for this assessment. The idea behind it is real enough: owners of rented property deserve a way to sell without emptying the building or running a public campaign.",
+    "blocks": [
+      {
+        "title": "Why rented",
+        "body": "Most buyers want vacant property. That pushes owners into notices, empty months and renovation before they can sell. We start from the opposite end: the building with its tenants is the thing we want to buy."
+      },
+      {
+        "title": "How we work",
+        "body": "One team from first call to notary. Clear questions, a written offer, no pressure. If a building doesn't fit, we say so quickly."
+      },
+      {
+        "title": "Who we are for",
+        "body": "Private landlords, heirs who inherited a rented house, owners who want to simplify or retire from letting, and advisors who help them."
+      }
+    ],
+    "note": "All names, copy, brand and process descriptions on this site are illustrative test content.",
+    "creditsTitle": "Photo credits",
+    "creditsNote": "All photos are illustrative and do not show Huurbaken properties."
+  },
+  "faqPage": {
+    "title": "Questions owners ask",
+    "lead": "Short answers to the questions we hear most. Something missing? Leave your details and ask us directly.",
+    "groups": [
+      {
+        "title": "Tenants",
+        "items": [
+          {
+            "q": "Do my tenants have to leave?",
+            "a": "No. We buy with the tenants in place. Their leases continue with Huurbaken as the new landlord, on the same terms."
+          },
+          {
+            "q": "When are the tenants told?",
+            "a": "We agree that with you. Usually tenants receive a letter after the transfer, with the new landlord's details and payment information."
+          },
+          {
+            "q": "Will you raise the rents?",
+            "a": "The existing leases pass over unchanged. Any future changes follow the lease and the applicable rental law, as they would with any landlord."
+          }
+        ]
+      },
+      {
+        "title": "The sale",
+        "items": [
+          {
+            "q": "Do you buy buildings that need maintenance?",
+            "a": "Yes, tell us about it. Condition is part of the conversation, not a reason to stop it."
+          },
+          {
+            "q": "Do I need an estate agent?",
+            "a": "No, you deal with us directly. You are always free to bring an advisor or a lawyer of your own."
+          },
+          {
+            "q": "Am I committed once I leave my details?",
+            "a": "No. Leaving your details only means we may contact you. You decide whether to continue at every step."
+          },
+          {
+            "q": "How is the price determined?",
+            "a": "We look at location, rents, lease types, condition and the building as a whole, and put it in a written offer you can check with your own advisor."
+          }
+        ]
+      },
+      {
+        "title": "Your details",
+        "items": [
+          {
+            "q": "What happens to the information I send?",
+            "a": "In a live setup it would be used only to contact you about a possible sale. On this demo site nothing is sent or stored."
+          }
+        ]
+      }
+    ]
+  },
+  "contactPage": {
+    "title": "Leave your details",
+    "lead": "Tell us who you are and what you own. We call you back to talk it through.",
+    "nextTitle": "What happens next",
+    "next": [
+      "We call you, usually to ask a few questions about the building.",
+      "If it fits, we plan a visit by appointment.",
+      "You receive a written offer and decide in your own time."
+    ],
+    "emailLabel": "Prefer email?",
+    "email": "hallo@huurbaken.example"
+  },
+  "privacyPage": {
+    "title": "Privacy",
+    "lead": "This is a demonstration site. The forms test the interface only.",
+    "sections": [
+      {
+        "title": "What this demo does",
+        "body": "Nothing you type in a form leaves your browser. There is no CRM, email service, analytics or tracking connected to this site."
+      },
+      {
+        "title": "What a live version would describe",
+        "body": "Which details are collected, why (to contact you about a possible sale), the legal basis, how long they are kept, who processes them, and your rights to access, correct and delete them under the GDPR."
+      },
+      {
+        "title": "Contact",
+        "body": "Questions about privacy would go to privacy@huurbaken.example. That address is fictional, like the company."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This poster has been torn down.",
+    "body": "The page you are looking for isn't here, or never was.",
+    "home": "Back to the start"
+  },
+  "footer": {
+    "tagline": "We buy rented homes and buildings. Tenants stay.",
+    "fictional": "Huurbaken is a fictional company, created for a design assessment.",
+    "rights": "© {year} Huurbaken",
+    "pages": "Pages",
+    "contact": "Contact",
+    "photos": "Photo credits"
+  }
+}
